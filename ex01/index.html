@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Final</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="abrirModal" class="controle-modal">
+
+    <main class="container">
+
+        <h1>Desafio Final</h1>
+
+        <div class="formulario">
+
+           <div class="area-letra">
+              <input
+                  type="text"
+                  id="letra"
+                  placeholder="Digite uma letra"
+                  maxlength="1"
+                >
+
+               <span id="letraAnimada"></span>
+            </div>
+
+            <input
+                type="number"
+                id="numero"
+                placeholder="Digite um número"
+            >
+
+            <button id="magia">Truque de Magia</button>
+
+            <button id="resetar">Resetar</button>
+
+            <label for="abrirModal" class="botao-explicacao">
+               Ver explicação
+            </label>
+
+        </div>
+
+        <div id="resultado"></div>
+
+    </main>
+
+    <!-- Modal de explicação -->
+    <div class="modal">
+
+        <div class="modal-conteudo">
+
+            <label for="abrirModal" class="fechar-modal">
+                &times;
+            </label>
+
+            <h2>Como funciona o truque?</h2>
+
+            <p>
+                O utilizador deve introduzir uma letra e um número.
+            </p>
+
+            <p>
+                Ao clicar em Truque de Magia, a letra aparece
+                em posições aleatórias dentro do primeiro campo.
+            </p>
+
+            <p>
+                A letra desaparece e volta a aparecer noutra
+                posição até atingir a quantidade indicada.
+            </p>
+
+            <p>
+                O objetivo é demonstrar a utilização de
+                números aleatórios e temporizadores.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
